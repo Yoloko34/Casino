@@ -1,2 +1,0 @@
-Pour bien faire fonctionner le code lancez casino.py en ayant tout les fichiers téléchargés au même endroit, ensuite vous devrez juste faire tourner le code et ecrire les noms des jeux de façon exactes.
-
